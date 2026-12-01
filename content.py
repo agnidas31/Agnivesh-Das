@@ -13,7 +13,7 @@ PROFILE = {
     "email": "agnivesh.das@gmail.com",
     "phone": "",  # kept out of this public repo; pass --phone to build.py for the private résumé
     "linkedin": "linkedin.com/in/agnivesh-das",
-    "portfolio": "agnidas31.github.io/Agnivesh-Das",  # switch to the custom domain once it is live
+    "portfolio": "agnidevai.com",
 }
 
 SUMMARY = (

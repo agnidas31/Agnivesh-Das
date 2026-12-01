@@ -103,9 +103,10 @@ Chart palette (validated): emerald `#00866b`, amber `#c97a00`, indigo `#5b4fd6`.
 
 ## Decisions log
 
-- Hub lives in `Agnivesh-Das`; Agnivesh wants a **custom domain** (name not chosen yet). When chosen:
-  set `SITE["custom_domain"]` and `SITE["base_url"]`, update `PROFILE["portfolio"]` in `content.py`,
-  rebuild (writes `CNAME`), and give him the DNS records to add.
+- Hub lives in `Agnivesh-Das`, served at **https://agnidevai.com** (Nov 30 2026). Domain bought at Namecheap
+  (BasicDNS: 4 GitHub A records on @, CNAME www → agnidas31.github.io, GitHub verification TXT), verified on his
+  GitHub account, HTTPS enforced. `CNAME` file in the repo must stay `agnidevai.com`. Project repos stay at
+  agnidas31.github.io/<Repo>/ and link back to the domain.
 - Public résumé PDF on the site has **no phone number**. Private résumé: `python3 build.py resume --phone "…" --out ~/…`.
 - Visitor chat agent ("ask my AI", fit check) is **deferred**: needs a small serverless backend + API key.
 - Résumé is allowed to run to 3 pages.
@@ -125,7 +126,6 @@ Chart palette (validated): emerald `#00866b`, amber `#c97a00`, indigo `#5b4fd6`.
 
 ## Open items
 
-- Custom domain name.
 - Walmart case-study material and sign-off.
 - Certifications (none listed yet; `CREDENTIALS` hides placeholders automatically).
 - Headshot photo for the hero (set `SITE["photo"]`).

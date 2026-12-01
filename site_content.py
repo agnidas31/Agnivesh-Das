@@ -10,8 +10,8 @@ then run `python3 build.py all`.
 SITE = {
     # Change to the custom domain (e.g. "https://agniveshdas.com") once DNS is set up,
     # and add a CNAME file at the repo root containing just the bare domain.
-    "base_url": "https://agnidas31.github.io/Agnivesh-Das/",
-    "custom_domain": "",
+    "base_url": "https://agnidevai.com/",
+    "custom_domain": "agnidevai.com",
     "github_user": "agnidas31",
     "resume_file": "Agnivesh_Das_Resume.pdf",
     "linkedin_url": "https://www.linkedin.com/in/agnivesh-das/",

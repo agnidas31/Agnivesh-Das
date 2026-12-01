@@ -2,7 +2,7 @@
 
 Data Analytics & AI Leader · Walmart · BP · Nike
 
-Live site: https://agnidas31.github.io/Agnivesh-Das/
+Live site: https://agnidevai.com
 
 Everything on the site and the résumé PDF is generated from two content files:
 
