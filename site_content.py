@@ -192,10 +192,14 @@ WORK_CATEGORIES = ["AI & agents", "Customer care", "Customer analytics", "Retail
 FEATURED = ["Smart-Woofie-Walmart", "CRM-Analysis-Walmart", "Single-Customer-Identifier-BP"]  # 3 cards, in order
 WORKED_WITH = ["Walmart", "BP", "Nike", "EmblemHealth"]
 EDUCATION_BADGE = "George Washington University"
+# First paragraph of the website's About section (website only).
+OVERVIEW_P1 = ("13+ years in analytics and AI across Walmart, BP, Nike and EmblemHealth, working at the intersection "
+               "of data, product and engineering. I currently lead a team of 8+ across Operations, Workforce "
+               "Management, CRM and Self-Serve AI for Walmart Customer Engagement Services.")
 # Second paragraph of the website's About section (website only; the résumé keeps content.SUMMARY as is).
 OVERVIEW_P2 = ("My throughline: take analytics from explaining what already happened to steering what the business "
                "does next. In practice that means governed metric layers that make enterprise data something leaders "
-               "can rely on, experiments that show what really moves the needle, and, more and more, AI agents that "
+               "can rely on, experiments that show what really moves the needle, and AI agents that "
                "hand leaders validated insights the moment they ask.")
 OVERVIEW_TITLE = "From rear-view reporting to steering the business"
 # "What I bring": skill chips. The first SKILLS_VISIBLE show; the rest sit behind "+N more".

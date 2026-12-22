@@ -94,7 +94,7 @@ def build_site() -> None:
         year=datetime.date.today().year, featured=featured, work_categories=cats,
         skills=site_content.SKILLS, skills_visible=site_content.SKILLS_VISIBLE,
         worked_with=site_content.WORKED_WITH, education_badge=site_content.EDUCATION_BADGE,
-        overview_title=site_content.OVERVIEW_TITLE, overview_p2=getattr(site_content, "OVERVIEW_P2", ""),
+        overview_title=site_content.OVERVIEW_TITLE, overview_p2=getattr(site_content, "OVERVIEW_P2", ""), overview_p1=getattr(site_content, "OVERVIEW_P1", ""),
     )
     (ROOT / "index.html").write_text(html, encoding="utf-8")
     print("hub -> index.html")
