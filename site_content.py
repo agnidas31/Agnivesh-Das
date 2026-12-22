@@ -197,7 +197,7 @@ OVERVIEW_P1 = ("13+ years in analytics and AI across Walmart, BP, Nike and Emble
                "of data, product and engineering. I currently lead a team of 8+ across Operations, Workforce "
                "Management, CRM and Self-Serve AI for Walmart Customer Engagement Services.")
 # Second paragraph of the website's About section (website only; the résumé keeps content.SUMMARY as is).
-OVERVIEW_P2 = ("My throughline: take analytics from explaining what already happened to steering what the business "
+OVERVIEW_P2 = ("My approach is consistent: take analytics from explaining what already happened to steering what the business "
                "does next. In practice that means governed metric layers that make enterprise data something leaders "
                "can rely on, experiments that show what really moves the needle, and AI agents that "
                "hand leaders validated insights the moment they ask.")
