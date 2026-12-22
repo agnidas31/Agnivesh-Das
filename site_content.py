@@ -206,12 +206,12 @@ OVERVIEW_TITLE = "From rear-view reporting to steering the business"
 SKILLS = [
     "AI & analytics strategy", "Agentic AI", "Conversational AI analytics", "Team leadership", "Executive storytelling",
     "Measurement frameworks", "Governed metrics & semantic layers", "Customer data unification",
-    "Customer lifetime value", "Survival analysis", "Customer segmentation", "Self-service analytics",
+    "Customer lifetime value", "Customer segmentation", "Self-service analytics",
     "Data modeling & governance", "Data pipelines & ETL", "BI & dashboard development", "Stakeholder management",
     "Fuel, fleet & shrink analytics", "Natural-language querying",
     "SQL", "Python", "PySpark", "BigQuery", "AWS", "Teradata", "Palantir Foundry", "Tableau", "Power BI", "Claude",
 ]
-SKILLS_VISIBLE = 18
+SKILLS_VISIBLE = 17
 
 # "Ways I work" lenses: tabbed section on the hub. Each item is a short, confirmed anecdote.
 LENSES = [
