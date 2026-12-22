@@ -329,7 +329,8 @@
         <!-- Photo: set SITE["photo"] in site_content.py; initials show until then. -->
         <div class="avatar">{% if site.photo %}<img src="{{ site.photo }}" alt="{{ p.name }}">{% else %}<div class="mono" aria-label="{{ p.name }}">AD</div>{% endif %}</div>
         <h1>{{ p.name }}</h1>
-        <p class="headline">{{ site.hero_title }}. {{ site.hero_line }}</p>
+        <p class="headline">{{ site.hero_title }}</p>
+        <p class="pitch">{{ site.hero_line }}</p>
         <div class="meta">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
           <span>{{ p.location }}</span><span>·</span><span>13+ years in data, analytics &amp; AI</span><span>·</span><span>Leading a team of 8+ at Walmart</span>

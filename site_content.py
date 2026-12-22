@@ -20,8 +20,9 @@ SITE = {
     # While empty, the hero shows an initials monogram in the photo's place.
     "photo": "",
     "vcard_file": "Agnivesh_Das.vcf",
-    "hero_line": "I turn fragmented enterprise data into decisions leaders trust, and build the AI that puts "
-                 "those answers in their hands.",
+    "hero_line": "I build the systems behind a business's next move: trusted metric layers, experiments that "
+                 "prove what works, and AI agents that bring insights straight to leaders. Then I take it from "
+                 "pilot to adoption.",
 }
 
 # Each project lives in its own GitHub repo (Victor's pattern). `repo` is the exact repo name;
