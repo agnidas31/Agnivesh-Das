@@ -247,6 +247,10 @@
   section.block { padding: 0; margin: 0 0 18px; }
   section.block > .wrap { background: #fff; border: 1px solid var(--rule); border-radius: 18px; padding: 40px; max-width: none; }
   section.block .about { gap: 40px; }
+  .about-plain h2 { font: 700 26px/1.2 "Inter", system-ui, sans-serif; color: var(--ink); letter-spacing: -.01em; margin: 0 0 16px; }
+  .about-plain p { font-size: 17.5px; line-height: 1.75; color: #374152; margin: 0 0 16px; max-width: none; }
+  .about-plain p:last-child { margin-bottom: 0; }
+  .about-plain p b { color: var(--ink); font-weight: 600; }
   .contact { margin-top: 0; }
 
   @media (max-width: 980px) {
@@ -359,13 +363,10 @@
   <main class="panels">
     <div data-panel="overview" id="overview" role="tabpanel">
 <section class="block" id="about">
-  <div class="wrap about">
-    <div>
-      <p class="kicker">Overview</p>
-      <h2>From rear-view reporting to steering the business</h2>
-    </div>
+  <div class="wrap about-plain">
+    <h2>About</h2>
     
-    <div><p><b>Data Analytics & AI Leader</b> with <b>13+ years</b> across <b>Walmart, BP and Nike</b>, currently leading a <b>team of 8+ across Operations, Workforce Management, CRM and Self-Serve AI</b> for Walmart Customer Engagement Services. Builds the foundations that make enterprise data trustworthy (governed metric repositories, measurement frameworks, data pipelines) and the AI agents that put answers in leaders' hands the moment they need them.</p><p>Expertise spans conversational AI, customer analytics and lifetime value, fuel and fleet operations, and data engineering, consistently turning analytics from a rear-view mirror into a steering wheel. Just as comfortable shaping the data strategy as building the first working version of it.</p></div>
+    <p><b>Data Analytics & AI Leader</b> with <b>13+ years</b> across <b>Walmart, BP and Nike</b>, currently leading a <b>team of 8+ across Operations, Workforce Management, CRM and Self-Serve AI</b> for Walmart Customer Engagement Services. Builds the foundations that make enterprise data trustworthy (governed metric repositories, measurement frameworks, data pipelines) and the AI agents that put answers in leaders' hands the moment they need them.</p><p>Expertise spans conversational AI, customer analytics and lifetime value, fuel and fleet operations, and data engineering, consistently turning analytics from a rear-view mirror into a steering wheel. Just as comfortable shaping the data strategy as building the first working version of it.</p>
   </div>
 </section>
 <section class="block" id="skills">
