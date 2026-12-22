@@ -17,13 +17,12 @@ PROFILE = {
 }
 
 SUMMARY = (
-    "<b>Data Analytics & AI Leader</b> with <b>13+ years</b> across <b>Walmart, BP and Nike</b>, currently leading a "
-    "<b>team of 8+ across Operations, Workforce Management, CRM and Self-Serve AI</b> for Walmart Customer Engagement "
-    "Services. Builds the foundations that make enterprise data trustworthy (governed metric "
-    "repositories, measurement frameworks, data pipelines) and the AI agents that put answers in leaders' hands the "
-    "moment they need them. Expertise spans conversational AI, customer analytics and lifetime value, fuel and fleet "
-    "operations, and data engineering, consistently turning analytics from a rear-view mirror into a steering wheel. "
-    "Just as comfortable shaping the data strategy as building the first working version of it."
+    "<b>13+ years in analytics and AI</b> across <b>Walmart, BP, Nike and EmblemHealth</b>, working at the "
+    "intersection of data, product and engineering. Currently leading a <b>team of 8+ across Operations, Workforce "
+    "Management, CRM and Self-Serve AI</b> for Walmart Customer Engagement Services. Consistent approach: take "
+    "analytics from explaining what already happened to steering what the business does next, through governed "
+    "metric layers that make enterprise data something leaders can rely on, experiments that show what really moves "
+    "the needle, and AI agents that hand leaders validated insights the moment they ask."
 )
 
 # Signature Work: the metric callout band. Keep each metric attached to its project.
