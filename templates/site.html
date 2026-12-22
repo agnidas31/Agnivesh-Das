@@ -379,7 +379,7 @@
   <div class="wrap about-plain">
     <h2>About</h2>
     {% set sp = summary.split(' Expertise spans', 1) %}
-    <p>{{ sp[0] | safe }}</p>{% if sp|length > 1 %}<p>Expertise spans{{ sp[1] | safe }}</p>{% endif %}
+    <p>{{ sp[0] | safe }}</p>{% if overview_p2 %}<p>{{ overview_p2 }}</p>{% elif sp|length > 1 %}<p>Expertise spans{{ sp[1] | safe }}</p>{% endif %}
   </div>
 </section>
 <section class="block" id="skills">
