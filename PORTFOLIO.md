@@ -124,10 +124,14 @@ Chart palette (validated): emerald `#00866b`, amber `#c97a00`, indigo `#5b4fd6`.
   #experience, #work, #education; deep links to inner sections like #featured open the right tab). He does NOT want "Check my fit" or an AI chat bot. Sections with nothing to
   show (certifications, awards, recommendations, articles) stay out until he supplies content. Booking service: next.
 
+- Company logos (Dec 22 2026): the agent does not copy company logo artwork itself. Tiles load
+  `logos/<name>.png` (walmart, bp, nike, emblemhealth, gwu) if Agnivesh uploads them; otherwise initials show.
+
 ## Open items
 
 - Walmart case-study material and sign-off.
 - Certifications (none listed yet; `CREDENTIALS` hides placeholders automatically).
+- Logo files in `logos/` (Agnivesh to upload; see logos/README.md).
 - Headshot photo for the hero (set `SITE["photo"]`).
 - Booking service for "Book a call" (e.g. Calendly / Google Calendar appointment page).
 - Fuel Margin Waterfall: integrated/environment margin definitions are a reading of dashboard labels; confirm with Agnivesh.
