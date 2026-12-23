@@ -132,7 +132,7 @@ Chart palette (validated): emerald `#00866b`, amber `#c97a00`, indigo `#5b4fd6`.
 - Walmart case-study material and sign-off.
 - Certifications (none listed yet; `CREDENTIALS` hides placeholders automatically).
 - Logo files in `logos/` (Agnivesh to upload; see logos/README.md).
-- Headshot photo for the hero (set `SITE["photo"]`).
+- Headshot: done (photo.jpg, 600×600 crop of his Dec 2026 portrait). Replace by uploading a new photo.jpg.
 - Booking service for "Book a call" (e.g. Calendly / Google Calendar appointment page).
 - Fuel Margin Waterfall: integrated/environment margin definitions are a reading of dashboard labels; confirm with Agnivesh.
 - EmblemHealth: confirm "Led" vs "Ran" for user acceptance testing.
