@@ -19,7 +19,7 @@ PROFILE = {
 SUMMARY = (
     "<b>13+ years in analytics and AI</b> across <b>Walmart, BP, Nike and EmblemHealth</b>, working at the "
     "intersection of data, product and engineering. Currently leading a <b>team of 8+ across Operations, Workforce "
-    "Management, CRM and Self-Serve AI</b> for Walmart Customer Engagement Services. Consistent approach: take "
+    "Management, CRM and Self-Serve AI</b> for Walmart Customer Engagement Services. Consistently shifts "
     "analytics from explaining what already happened to steering what the business does next, through governed "
     "metric layers that make enterprise data something leaders can rely on, experiments that show what really moves "
     "the needle, and AI agents that hand leaders validated insights the moment they ask."
