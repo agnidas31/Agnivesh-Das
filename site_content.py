@@ -16,8 +16,8 @@ SITE = {
     "resume_file": "Agnivesh_Das_Resume.pdf",
     "linkedin_url": "https://www.linkedin.com/in/agnivesh-das/",
     "hero_title": "Data Analytics & AI Leader",
-    # Headshot: put the image in this repo (e.g. "photo.jpg") and set its file name here.
-    # While empty, the hero shows an initials monogram in the photo's place.
+    # Headshot: upload "photo.jpg" to the repo root and it appears automatically (or set another file name here).
+    # Until the file exists, the hero shows an initials monogram in the photo's place.
     "photo": "",
     "vcard_file": "Agnivesh_Das.vcf",
     "hero_line": "I build the systems behind a business's next move: trusted metric layers, experiments that "
